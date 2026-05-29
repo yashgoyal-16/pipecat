@@ -1,0 +1,19 @@
+# Pipecat AI voice agent
+pipecat-ai[websocket,openai,silero]>=0.0.86
+pipecat-vobiz>=0.0.2
+
+# Web framework
+fastapi
+uvicorn
+python-multipart
+
+# HTTP client
+aiohttp
+httpx
+
+# Supabase (call records, agent config, recordings, edge functions)
+supabase
+
+# Environment & logging
+python-dotenv
+loguru
